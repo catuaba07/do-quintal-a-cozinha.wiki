@@ -1,4 +1,4 @@
-Bem vinda a nossa Varanda!
+Bem vinda a nossa casa!
 
 Aqui onde contamos historias e causos
 
