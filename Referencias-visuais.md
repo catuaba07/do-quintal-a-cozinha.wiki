@@ -1,0 +1,5 @@
+![cartilha-agroecologica](https://github.com/user-attachments/assets/5870008d-da53-4af7-a6d3-ac535e27dfe5)
+![mapeamento-ferramentas](https://github.com/user-attachments/assets/f54827c0-4f38-4faf-8b75-d1187a125b57)
+![pag-inicial](https://github.com/user-attachments/assets/89803970-432e-4e18-94cb-be9a06209c8b)
+![ref-visual](https://github.com/user-attachments/assets/71e19197-3ab2-481e-b40d-cbc125057cc4)
+![xita-ref-id-visual](https://github.com/user-attachments/assets/705ec4c5-a94f-412b-9dec-229a4b00f470)
