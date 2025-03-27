@@ -1,6 +1,10 @@
 
 ![banner](https://github.com/user-attachments/assets/fd863734-26c1-4e23-95d4-64a898c2df87)
 ![cartaz](https://github.com/user-attachments/assets/22690ec8-483d-4afd-b950-474e244b84bd)
+![vera](https://github.com/user-attachments/assets/049101e2-dae7-4fff-8d55-3e394bfdcbdc)
+![mulheres-com-banners](https://github.com/user-attachments/assets/f4c17baa-12cf-4b72-9fd1-a2ad2dd5876d)
+![irmas](https://github.com/user-attachments/assets/74c19dbf-09fc-4132-9fe7-f84ff642af33)
+
 ![logo](https://github.com/user-attachments/assets/aae6f6c5-d415-4c03-9136-f0ff55f93d0c)
 ![mulher](https://github.com/user-attachments/assets/3e5daeb0-5a91-4b9f-9383-f2a1dfa9dcd2)
 ![mulheres](https://github.com/user-attachments/assets/692b9959-f0ff-4e24-9a4d-db14f7320df4)
